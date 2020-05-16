@@ -40,3 +40,5 @@
 - Traveling Salesman Problem, 외판원 문제
 ###  NP문제?
 - https://namu.wiki/w/P-NP%20%EB%AC%B8%EC%A0%9C
+- https://zeddios.tistory.com/92
+- https://zeddios.tistory.com/93
