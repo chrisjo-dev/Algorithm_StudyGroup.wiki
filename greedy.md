@@ -31,6 +31,26 @@
 ![다익스트라 그래프](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile21.uf.tistory.com%2Fimage%2F99DB9633598878032E524C)
 
 ## 거스름돈 나누기
+```
+# value는 내야하는 돈
+def min_coin_count(value, coin_list):
+    total_coin_count = 0
+    details = list()
+    coin_list.sort(reverse=True)
+    
+    for coin in coin_list:
+        # 큰 단위의 코인으로 먼저 value를 나눔. 이 값은 갯수가 될 수 있음.
+        coin_num = value // coin 
+        
+        # 모든 동전의 갯수를 알아야하기 때문에 담아준다.
+        total_coin_count += coin_num
+        
+        # value값에 뺴줘서 단위와 갯수를 곱하면 이 값이 얼마를 뜻하는지 알 수있음.
+        value -= coin_num * coin
+        # coin은 단위, coin_num은 갯수
+        details.append([coin, coin_num])
+    return total_coin_count, details
+```
 
 ## 용어정리
 
