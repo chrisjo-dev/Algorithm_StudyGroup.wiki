@@ -28,6 +28,7 @@
 - 우선순위 큐 사용으로 속도를 높이는 방법이 있다.
 - 시간복잡도는 O(N^2)
 - 이게 왜 “욕심쟁이”인가?????
+![다익스트라 그래프](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile21.uf.tistory.com%2Fimage%2F99DB9633598878032E524C)
 
 ## 거스름돈 나누기
 
