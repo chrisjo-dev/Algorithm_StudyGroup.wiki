@@ -15,7 +15,7 @@
 - 간선 선택을 기반으로함.
 - 그래프의 모든 간선 중에서 가중치가 가장 작은 것부터 차례대로 선택한다 (cycle을 만드는 경우는 제외)ㅁ
 - 시간복잡도는 O(nlogn)이다.
-
+![크루스칼 그래프](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FIYeWM%2FbtqyMrEDmiw%2FYbdRMkXUyY0JCpf01jhi5K%2Fimg.png)
 ### 적용
 - 그래프 내 적은 숫자의 간선만을 가지는 ‘희소 그래프’의 경우 Kruskal이 적합.<br/>
 - 그래프에 간선이 많이 존재하는 ‘밀집 그래프’의 경우는 Prim이 적합.
