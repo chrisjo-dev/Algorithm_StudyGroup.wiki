@@ -1,4 +1,4 @@
-Welcome to the Algorithm_StudyGroup wiki!
+Welcome to the Algorithm_StudyGroup wiki! <br>
 팀 노션 주소
 https://www.notion.so/adcefbe705874d03b7f3c4a2226aee66
 
